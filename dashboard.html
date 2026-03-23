@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - InggrisMudah</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-globe"></i> InggrisMudah
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-book"></i>
+                <span>Pelajaran</span>
+                <div class="badge">25</div>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-brain"></i>
+                <span>Latihan</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-bookmark"></i>
+                <span>Kamus</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-chart-line"></i>
+                <span>Progress</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-cog"></i>
+                <span>Profil</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1>Halo, Budi! 👋</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="notification">
+                    <i class="fas fa-bell"></i>
+                    <span class="notif-badge">3</span>
+                </div>
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Budi&background=4F46E5&color=fff&size=40&bold=true" alt="Profile">
+                    <span>Budi Santoso</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Cards -->
+        <section class="dashboard-stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card primary">
+                        <div class="stat-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Pelajaran Selesai</h3>
+                            <div class="stat-number">12/50</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 24%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stat-card secondary">
+                        <div class="stat-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Streak Harian</h3>
+                            <div class="stat-number">🔥 7 Hari</div>
+                        </div>
+                    </div>
+                    <div class="stat-card success">
+                        <div class="stat-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Total XP</h3>
+                            <div class="stat-number">1,250 XP</div>
+                        </div>
+                    </div>
+                    <div class="stat-card warning">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Best Score</h3>
+                            <div class="stat-number">95%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Today Lesson -->
+        <section class="today-lesson">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Hari Ini</h2>
+                    <a href="#" class="view-all">Lihat Semua →</a>
+                </div>
+                <div class="lesson-card">
+                    <div class="lesson-preview">
+                        <img src="https://images.unsplash.com/photo-1524178232363-933d15b4d95e?w=400&h=250&fit=crop&crop=center" alt="Lesson">
+                        <div class="lesson-overlay">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lesson-info">
+                        <div class="lesson-meta">
+                            <span class="level">Pemula • Lesson 13</span>
+                            <span class="duration">⏱️ 15 menit</span>
+                        </div>
+                        <h3>Past Tense - Cerita Masa Lampau</h3>
+                        <p>Belajar verb bentuk kedua dan kalimat negative past tense.</p>
+                        <div class="lesson-actions">
+                            <button class="btn-primary large">
+                                <i class="fas fa-play"></i> Mulai Pelajaran
+                            </button>
+                            <button class="btn-outline">
+                                <i class="fas fa-bookmark"></i> Tandai
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Actions (REPLACE) -->
+<a href="lesson.html" class="action-card">
+    <i class="fas fa-play-circle"></i>
+    <h3>Mulai Pelajaran</h3>
+</a>
+
+<!-- Today Lesson Button -->
+<button class="btn-primary large" onclick="window.location.href='lesson.html'">
+    <i class="fas fa-play"></i> Mulai Pelajaran
+</button>
+
+        <!-- Recent Activity -->
+        <section class="recent-activity">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Aktivitas Terbaru</h2>
+                </div>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-icon success">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>Quiz Present Continuous</h4>
+                            <p>Score: <strong>9/10</strong> • 2 jam yang lalu</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon warning">
+                            <i class="fas fa-exclamation"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>Kata "difficult" salah 3x</h4>
+                            <p>Tambahkan ke kamus • 4 jam yang lalu</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon primary">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>Lesson 12 selesai</h4>
+                            <p>+150 XP • Kemarin</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

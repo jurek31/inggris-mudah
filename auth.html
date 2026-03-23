@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/Register - InggrisMudah</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Auth tabs (tetap sama) -->
+<div class="auth-tabs">
+    <!-- ... existing tabs ... -->
+</div>
+<body class="auth-page">
+    <div class="auth-container">
+        <!-- Left Side - Branding -->
+        <div class="auth-branding">
+            <div class="logo">
+                <i class="fas fa-globe"></i> InggrisMudah
+            </div>
+            <h1>Belajar Inggris <span class="highlight">Mudah</span></h1>
+            <p>Mulai perjalananmu belajar bahasa Inggris dari nol. Gratis selamanya!</p>
+            <div class="auth-stats">
+                <div class="stat">
+                    <div class="stat-number">10K+</div>
+                    <span>Pelajar</span>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">50+</div>
+                    <span>Pelajaran</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side - Forms -->
+        <div class="auth-forms">
+            <div class="auth-tabs">
+                <button class="tab-btn active" data-tab="login">
+                    <i class="fas fa-sign-in-alt"></i> Masuk
+                </button>
+                <button class="tab-btn" data-tab="register">
+                    <i class="fas fa-user-plus"></i> Daftar
+                </button>
+            </div>
+
+            <!-- Login Form -->
+            <form class="auth-form active" id="loginForm">
+                <h2>Selamat Datang Kembali!</h2>
+                <p>Masuk untuk melanjutkan belajarmu</p>
+                
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                
+                <div class="form-options">
+                    <label class="checkbox">
+                        <input type="checkbox"> Ingat saya
+                    </label>
+                    <a href="#" class="forgot-link">Lupa Password?</a>
+                </div>
+                
+                <button type="submit" class="btn-primary full-width">
+                    <i class="fas fa-arrow-right"></i> Masuk
+                </button>
+                
+                <div class="divider">
+                    <span>atau</span>
+                </div>
+                
+                <button type="button" class="btn-google">
+                    <i class="fab fa-google"></i> Google
+                </button>
+            </form>
+
+            <!-- Register Form -->
+            <form class="auth-form" id="registerForm">
+                <h2>Buat Akun Baru</h2>
+                <p>Gabung gratis dan mulai belajar sekarang!</p>
+                
+                <div class="input-row">
+                    <div class="input-group">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Nama Lengkap" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Konfirmasi Password" required>
+                </div>
+                
+                <label class="checkbox">
+                    <input type="checkbox" required>
+                    Saya setuju dengan <a href="#">Syarat & Ketentuan</a>
+                </label>
+                
+                <button type="submit" class="btn-primary full-width">
+                    <i class="fas fa-user-plus"></i> Daftar Gratis
+                </button>
+                
+                <div class="divider">
+                    <span>atau</span>
+                </div>
+                
+                <button type="button" class="btn-google">
+                    <i class="fab fa-google"></i> Daftar dengan Google
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content success">
+            <i class="fas fa-check-circle"></i>
+            <h3>Akun Berhasil Dibuat!</h3>
+            <p>Selamat datang di InggrisMudah. Mulai belajarmu sekarang!</p>
+            <div class="modal-actions">
+                <a href="dashboard.html" class="btn-primary">Ke Dashboard</a>
+                <button class="btn-outline" id="closeModal">Nanti Saja</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

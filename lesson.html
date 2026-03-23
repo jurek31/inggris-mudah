@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 13 - Past Tense | InggrisMudah</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+     
+</head>
+<body>
+    <!-- Sidebar (sama seperti dashboard) -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-globe"></i> InggrisMudah
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item">
+                <i class="fas fa-home"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" class="nav-item active">
+                <i class="fas fa-book"></i>
+                <span>Pelajaran</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-brain"></i>
+                <span>Latihan</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-bookmark"></i>
+                <span>Kamus</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-chart-line"></i>
+                <span>Progress</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content lesson-page">
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <a href="dashboard.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+                <div class="lesson-header">
+                    <h1>Past Tense</h1>
+                    <div class="lesson-meta">
+                        <span class="level">Pemula • Lesson 13</span>
+                        <span class="progress">24% selesai</span>
+                    </div>
+                </div>
+            </div>
+            <div class="topbar-right">
+                <button class="mark-complete">
+                    <i class="fas fa-check"></i> Selesai
+                </button>
+            </div>
+        </header>
+
+        <!-- Tambahkan SEBELUM <div class="lesson-progress"> -->
+<div class="welcome-screen">
+    <div class="welcome-content">
+        <i class="fas fa-book-open-reader welcome-icon"></i>
+        <h1>Selamat Datang di Lesson 13</h1>
+        <p>Past Tense - Cerita Masa Lampau</p>
+        <p class="welcome-desc">Estimasi: 15 menit • Level: Pemula</p>
+        <button class="btn-primary start-lesson" id="startLesson">
+            <i class="fas fa-rocket"></i> Mulai Belajar
+        </button>
+    </div>
+</div>
+
+<!-- Lesson Progress (sembunyikan dulu) -->
+<div class="lesson-progress hidden">
+    <!-- ... existing progress code ... -->
+</div>
+        <!-- Lesson Progress -->
+        <section class="lesson-progress">
+            <div class="container">
+                <div class="progress-container">
+                    <div class="progress-step active">
+                        <div class="step-icon">1</div>
+                        <div class="step-label">Video</div>
+                    </div>
+                    <div class="progress-step">
+                        <div class="step-icon">2</div>
+                        <div class="step-label">Materi</div>
+                    </div>
+                    <div class="progress-step">
+                        <div class="step-icon">3</div>
+                        <div class="step-label">Quiz</div>
+                    </div>
+                    <div class="progress-step">
+                        <div class="step-icon">4</div>
+                        <div class="step-label">Latihan</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section (Step 1) -->
+        <section class="lesson-section video-section active">
+            <div class="container">
+                <div class="video-container">
+                    <div class="video-player">
+                        <div class="video-placeholder">
+                            <i class="fas fa-play-circle" id="playVideo"></i>
+                            <div class="video-info">
+                                <h2>Video Penjelasan Past Tense</h2>
+                                <p>Durasi: 8 menit 32 detik</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-controls">
+                        <button class="control-btn" id="playBtn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="control-btn" id="pauseBtn">
+                            <i class="fas fa-pause"></i>
+                        </button>
+                        <span class="time">0:00 / 8:32</span>
+                        <div class="volume-control">
+                            <i class="fas fa-volume-up"></i>
+                            <input type="range" min="0" max="100" value="80">
+                        </div>
+                    </div>
+                </div>
+                <div class="section-actions">
+                    <button class="next-section" onclick="nextSection()">
+                        <i class="fas fa-arrow-right"></i> Lanjut ke Materi
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Materi Section (Step 2) -->
+        <section class="lesson-section materi-section">
+            <div class="container">
+                <div class="materi-content">
+                    <div class="grammar-card">
+                        <h3><i class="fas fa-lightbulb"></i> Rumus Past Tense</h3>
+                        <div class="grammar-rules">
+                            <div class="rule-item">
+                                <strong>Positive:</strong> Subject + V2
+                                <div class="example">I <strong>went</strong> to school.</div>
+                            </div>
+                            <div class="rule-item">
+                                <strong>Negative:</strong> Subject + did not + V1
+                                <div class="example">She <strong>did not go</strong> yesterday.</div>
+                            </div>
+                            <div class="rule-item">
+                                <strong>Question:</strong> Did + Subject + V1?
+                                <div class="example"><strong>Did</strong> you <strong>play</strong> football?</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="vocab-card">
+                        <h3><i class="fas fa-book"></i> 10 Kata Baru</h3>
+                        <div class="vocab-list">
+                            <div class="vocab-item">
+                                <span class="word">went</span>
+                                <audio controls class="audio-player">
+                                    <source src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVigdZq..." type="audio/wav">
+                                </audio>
+                                <span class="meaning">(go) pergi</span>
+                            </div>
+                            <!-- 9 vocab lainnya sama format ini -->
+                        </div>
+                    </div>
+                </div>
+                <div class="section-actions">
+                    <button class="prev-section" onclick="prevSection()">← Video</button>
+                    <button class="next-section" onclick="nextSection()">Quiz →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section (Step 3) -->
+        <section class="lesson-section quiz-section">
+            <div class="container">
+                <div class="quiz-header">
+                    <h3>Quiz Past Tense • 10 soal</h3>
+                    <div class="quiz-progress">
+                        <div class="quiz-bar">
+                            <div class="quiz-fill" style="width: 30%"></div>
+                        </div>
+                        <span>3/10 • Score: 2/3</span>
+                    </div>
+                </div>
+
+                <div class="quiz-question active">
+                    <div class="question">
+                        <h4>1. Yesterday I ______ to the market.</h4>
+                        <audio controls class="audio-player-small">
+                            <source src="#" type="audio/mpeg">
+                        </audio>
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q1" value="a">
+                            <span>go</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q1" value="b">
+                            <span>went</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q1" value="c">
+                            <span>goes</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q1" value="d">
+                            <span>going</span>
+                        </label>
+                    </div>
+                    <div class="feedback hidden">
+                        <i class="fas fa-check"></i>
+                        <span>Jawaban benar: <strong>went</strong></span>
+                    </div>
+                </div>
+
+                <div class="section-actions">
+                    <button class="prev-section" onclick="prevSection()">← Materi</button>
+                    <button class="next-section" onclick="nextSection()">Latihan →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latihan Section (Step 4) -->
+        <section class="lesson-section latihan-section">
+            <div class="container">
+                <h3>Latihan Speaking</h3>
+                <div class="speaking-exercise">
+                    <div class="exercise-prompt">
+                        <p>Ucapkan kalimat ini:</p>
+                        <div class="prompt-text">"Yesterday, I went to the beach with my friends."</div>
+                        <audio controls>
+                            <source src="#" type="audio/mpeg">
+                        </audio>
+                    </div>
+                    <div class="record-section">
+                        <button class="record-btn" id="recordBtn">
+                            <i class="fas fa-microphone"></i>
+                            <span>Rekam Jawaban</span>
+                        </button>
+                        <div class="recording-indicator hidden">
+                            <div class="wave"></div>
+                            <span>Recording...</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-actions">
+                    <button class="prev-section" onclick="prevSection()">← Quiz</button>
+                    <button class="complete-lesson">✅ Selesai Lesson</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="lesson.js"></script>
+</body>
+</html>

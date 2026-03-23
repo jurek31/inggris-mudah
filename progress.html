@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress - InggrisMudah</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Sidebar (sama seperti sebelumnya) -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-globe"></i> InggrisMudah
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item">
+                <i class="fas fa-home"></i> <span>Dasbor</span>
+            </a>
+            <a href="lesson.html" class="nav-item">
+                <i class="fas fa-book"></i> <span>Pelajaran</span> <div class="badge">25</div>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-brain"></i> <span>Latihan</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-bookmark"></i> <span>Kamus</span>
+            </a>
+            <a href="progress.html" class="nav-item active">
+                <i class="fas fa-chart-line"></i> <span>Progres</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content progress-page">
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+                <h1>Progres Saya</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Budi&background=4F46E5&color=fff&size=40&bold=true" alt="Profile">
+                    <span>Havid Krisnawan</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="container">
+            <!-- Overall Progress -->
+            <section class="progress-overview">
+                <div class="overview-grid">
+                    <div class="overview-card mastery">
+                        <h3>Level Master</h3>
+                        <div class="mastery-circle">
+                            <svg width="160" height="160">
+                                <circle class="progress-bg" cx="80" cy="80" r="70"></circle>
+                                <circle class="progress-fill mastery-fill" cx="80" cy="80" r="70"></circle>
+                            </svg>
+                            <div class="mastery-text">
+                                <div class="mastery-score">87%</div>
+                                <div class="mastery-label">Pemula Lanjutan</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="overview-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">25/50</div>
+                            <div class="stat-label">Pelajaran</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">1,450</div>
+                            <div class="stat-label">Total XP</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">🔥 12</div>
+                            <div class="stat-label">Streak</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cert-badge">
+                    <i class="fas fa-certificate"></i>
+                    <h4>Sertifikat Pemula</h4>
+                    <p>Selesaikan 25 pelajaran untuk dapatkan sertifikat!</p>
+                    <button class="btn-primary">Unduh Sertifikat</button>
+                </div>
+            </section>
+
+            <!-- Skill Breakdown -->
+            <section class="skill-breakdown">
+                <h2>Skill Breakdown</h2>
+                <div class="skills-grid">
+                    <div class="skill-card grammar">
+                        <div class="skill-header">
+                            <i class="fas fa-language"></i>
+                            <h3>Grammar</h3>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 92%"></div>
+                            </div>
+                            <span class="skill-score">92%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card vocab">
+                        <div class="skill-header">
+                            <i class="fas fa-book"></i>
+                            <h3>Vocabulary</h3>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 78%"></div>
+                            </div>
+                            <span class="skill-score">78%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card speaking">
+                        <div class="skill-header">
+                            <i class="fas fa-microphone"></i>
+                            <h3>Speaking</h3>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 65%"></div>
+                            </div>
+                            <span class="skill-score">65%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card listening">
+                        <div class="skill-header">
+                            <i class="fas fa-headphones"></i>
+                            <h3>Listening</h3>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 81%"></div>
+                            </div>
+                            <span class="skill-score">81%</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Charts Section -->
+            <section class="charts-section">
+                <div class="charts-header">
+                    <h2>Perkembangan Mingguan</h2>
+                    <div class="chart-tabs">
+                        <button class="chart-tab active" data-chart="xp">XP</button>
+                        <button class="chart-tab" data-chart="lessons">Pelajaran</button>
+                        <button class="chart-tab" data-chart="accuracy">Akurasi</button>
+                    </div>
+                </div>
+                
+                <div class="chart-container">
+                    <canvas id="progressChart"></canvas>
+                </div>
+            </section>
+
+            <!-- Recent Lessons -->
+            <section class="recent-lessons">
+                <h2>Pelajaran Terakhir</h2>
+                <div class="lessons-list">
+                    <div class="lesson-item completed">
+                        <div class="lesson-info">
+                            <h4>Present Continuous</h4>
+                            <p>Lesson 12 • 95% Score</p>
+                        </div>
+                        <div class="lesson-score">95%</div>
+                    </div>
+                    <div class="lesson-item completed">
+                        <div class="lesson-info">
+                            <h4>Past Tense</h4>
+                            <p>Lesson 13 • 87% Score</p>
+                        </div>
+                        <div class="lesson-score">87%</div>
+                    </div>
+                    <div class="lesson-item ongoing">
+                        <div class="lesson-info">
+                            <h4>Future Tense</h4>
+                            <p>Lesson 14 • Sedang berlangsung</p>
+                        </div>
+                        <div class="lesson-status">Ongoing</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Weak Areas -->
+            <section class="weak-areas">
+                <h2>Area Perlu Diperbaiki</h2>
+                <div class="weak-grid">
+                    <div class="weak-item">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h4>Irregular Verbs</h4>
+                        <p>Go-Went, Eat-Ate (salah 5x)</p>
+                        <button class="btn-outline small">Latih</button>
+                    </div>
+                    <div class="weak-item">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h4>Pronunciation</h4>
+                        <p>/θ/ & /ð/ sounds (3x salah)</p>
+                        <button class="btn-outline small">Latih</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
